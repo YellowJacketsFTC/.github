@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, We're the Yellow Jackets FTC Team #39376 👋
+# Hi, We're the Yellow Jackets FTC Team #39376 🐝
 
 <a href="https://github.com/YellowJacketsFTC"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/GitHub-%40YellowJacketsFTC-181717.svg?logo=github&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="GitHub" src="https://www.shieldcn.dev/badge/GitHub-%40YellowJacketsFTC-181717.svg?logo=github&amp;variant=branded&amp;size=sm&amp;mode=light"></picture></a>
 
